@@ -1,0 +1,16 @@
+name: BotGuard
+version: 1.0.0
+main: com.theossmp.botguard.BotGuard
+api-version: '1.21'
+description: Keeps an anchor bot in Creative mode, immortal, and untouchable.
+
+commands:
+  bot:
+    description: Manage the protected anchor bot
+    usage: /bot <setname|tp|status|reload>
+    permission: botguard.admin
+
+permissions:
+  botguard.admin:
+    description: Access to BotGuard OP commands
+    default: op

@@ -1,0 +1,5 @@
+bot-name: "GuardianBot"
+force-creative: true
+block-damage: true
+block-potions: true
+block-targeting: true
